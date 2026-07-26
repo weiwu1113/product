@@ -2,6 +2,11 @@
     color: var(--color-primary-400);
 }
 
+.category li:hover {
+    background: var(--color-primary-400);
+    color: var(--color-neutral-0);
+}
+
 .product-list {
     width: 342px;
 }

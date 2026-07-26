@@ -26,12 +26,17 @@
   --color-neutral-800: #343A40;
   --color-neutral-900: #212529;
 
+  /* Functional */
+  --color-functional-danger-100: #FCF1F1 ;
+  --color-functional-danger-200: #EBA7A7 ;
+  --color-functional-danger-300: #D74F4F ;
   }
 
 body {
   line-height: 1.5;
   letter-spacing: 0.05em;
   font-family: "Noto Sans", sans-serif;
+  color: var(--color-neutral-900);
 }
 
 img {
@@ -67,7 +72,7 @@ a {
 }
 
 .ai-c {
-align-items: center;
+    align-items: center;
 }
 
 /* 格線系統設定 */
@@ -117,6 +122,12 @@ y+間距(24px)*幾間距==>就是占據的比例了
 
 
 /*字型*/
+.headings-h2 {
+    font-size: 32px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
 .headings-h3 {
     font-size: 28px ;
     line-height: 1.2;
@@ -129,6 +140,11 @@ y+間距(24px)*幾間距==>就是占據的比例了
     font-weight: 700 ;
 }
 
+.headings-h5 {
+    font-size: 20px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
 
 .headings-h6 {
     font-size: 16px ;
@@ -139,6 +155,11 @@ y+間距(24px)*幾間距==>就是占據的比例了
 .label-md {
   font-weight: 500 ;
   font-size: 16px ;
+}
+
+.paragraph-md {
+    font-size: 16px ;
+    font-weight: 400 ;  
 }
 
 .paragraph-sm {
@@ -152,13 +173,13 @@ y+間距(24px)*幾間距==>就是占據的比例了
 
 
 /*icon*/
-.material-symbols-outlined {
+.icon-chevron {
     size: 24px ;
     padding: 12px;
 }
 
 /*元件*/
-.breadcrumb-item + .breadcrumb-item ::before {
+.breadcrumb-item + .breadcrumb-item::before {
     content: "/";
     padding: 0 12px;
     color: var(--color-neutral-300);
@@ -193,6 +214,12 @@ y+間距(24px)*幾間距==>就是占據的比例了
     color: var(--color-neutral-0);
 }
 
+.btn-neutral {
+    border: 1px solid var(--color-neutral-300);
+    background: var(--color-neutral-0);
+    color: var(--color-neutral-900);
+}
+
 .footer {
     background: var(--color-neutral-100);
 }
@@ -205,6 +232,10 @@ y+間距(24px)*幾間距==>就是占據的比例了
 .m-tb-32 {
     margin-top: 32px ;
     margin-bottom: 32px ;
+}
+
+.mr-2 {
+    margin-right: 2px ;
 }
 
 .mr-8 {
@@ -227,12 +258,36 @@ y+間距(24px)*幾間距==>就是占據的比例了
     margin-right: 40px ;
 }
 
+.ml-24 {
+    margin-left: 24px;
+}
+
+.mt-8 {
+    margin-top: 8px ;
+}
+
+.mt-12 {
+    margin-top: 12px ;
+}
+
 .mt-32 {
     margin-top: 32px ;
 }
 
+.mt-40 {
+    margin-top: 40px ;
+}
+
+.mt-44 {
+    margin-top: 44px ;
+}
+
 .mb-4 {
     margin-bottom: 4px;
+}
+
+.mb-8 {
+    margin-bottom: 8px;
 }
 
 .mb-12 {
@@ -247,12 +302,17 @@ y+間距(24px)*幾間距==>就是占據的比例了
     margin-bottom: 24px;
 }
 
+.mb-32 {
+    margin-bottom: 32px;
+}
+
 .mb-48 {
     margin-bottom: 48px;
 }
 
-.mb-64 {
-    margin-bottom: 64px;
+.ptb-9-5 {
+    padding-top: 9.5px ;
+    padding-bottom: 9.5px ;
 }
 
 .ptb-12 {
@@ -263,6 +323,15 @@ y+間距(24px)*幾間距==>就是占據的比例了
 .ptb-24 {
     padding-top: 24px ;
     padding-bottom: 24px ;
+}
+
+.ptb-48 {
+    padding-top: 48px ;
+    padding-bottom: 48px ;
+}
+
+.pt-64 {
+    padding-top: 64px;
 }
 
 .pb-64 {
