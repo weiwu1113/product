@@ -13,31 +13,38 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="container d-flex ai-c jc-sb">
-        <ul class="d-flex ai-c m-tb-16">
+    <!-- 導覽列 --> 
+    <nav class="container d-flex ai-c jc-sb m-tb-16  m-tb-sm-12">
+        <ul class="d-flex ai-c">
             <li><a href="#" class="mr-48"><img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/73cf206013997d2173d20441794095af8b1ee3b9/2025-week1/logo.svg" alt="logo"></a></li>
-            <li><a href="index.html" class="mr-40 label-md ptb-12">商品列表</a></li>
-            <li><a href="https://codepen.io/TristaWu/pen/MYJVQOa"  class="label-md ptb-12">品牌故事</a></li>
-        </ul>
+            <li><a href="index.html" class="mr-40 label-md ptb-12 d-sm-none">商品列表</a></li>
+            <li><a href="story.html"  class="label-md ptb-12 d-sm-none">品牌故事</a></li>
+            </ul>
         <a href="">
             <span class="material-symbols-outlined">
-                person
+            person
             </span>
         </a>
     </nav>
-    <main class="container m-tb-32 b-48">
-        <nav class="mb-24">
+    <main class="container m-tb-32 b-48 mtb-md-16">
+        <!-- 麵包屑導覽 -->
+        <nav class="mb-24 mb-md-12">
             <ul class="d-flex">
                 <li class="breadcrumb-item">
                     <a href="#" class="breadcrumb-link">首頁</a>
                 </li>
-                <li class="breadcrumb-item"><a href="#">所有商品</a></li>
+                <li class="breadcrumb-item">
+                    <a href="#" class="breadcrumb-link">女鞋</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">所有商品</a>
+                </li>
             </ul>
         </nav>
-        <h1 class="headings-h3 mb-24">所有商品</h1>
+        <h1 class="headings-h3 mb-24 ptb-7 h4-md mb-md-12 ptb-md-9-5">女鞋</h1>
         <div class="d-flex">
             <!-- category -->
-            <div class="col-2 label-md">
+            <div class="col-2 label-md d-md-none">
                 <nav>
                     <ul class="category">
                         <li class="mb-16">
@@ -59,68 +66,75 @@
                 </nav>
             </div>
             <!-- product-list -->
-            <div class="col-10">
-                <div class="d-flex fw-w">
-                    <div class="product-list mr-24 mb-48">
+            <div class="col-10 col-md-4 mb-48 mb-md-24">
+                <div class="d-flex fw-w mb-48 product-gap mb-md-32">
+                    <div class="product-list ">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/image.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">PLATFORM 404</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/image.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0 mb-md-0">PLATFORM 404</h2>
                             <p class="label-md">NT$2,600</p>
                         </a>
                     </div>
-                    <div class="product-list mr-24 mb-48">
+                    <div class="product-list">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-1.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">PLATFORM 404</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-1.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">PLATFORM 404</h2>
                             <p class="label-md">NT$2,600</p>
                         </a>
                     </div>
-                    <div class="product-list mb-48">
+                    <div class="product-list">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-2.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">VM001</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-2.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">VM001</h2>
                             <p class="label-md">NT$2,600</p>
                         </a>
                     </div>
-                    <div class="product-list mr-24 mb-48">
+                    <div class="product-list">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-3.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">Melty Kiss</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-3.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">Melty Kiss</h2>
                             <p class="label-md">NT$4,000</p>
                         </a>
                     </div>
-                    <div class="product-list mr-24 mb-48">
+                    <div class="product-list ">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-4.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">BOOMBLOK</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-4.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">BOOMBLOK</h2>
                             <p class="label-md">NT$3,200</p>
                         </a>
                     </div>
-                    <div class="product-list mb-48">
+                    <div class="product-list">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-5.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">BOOMBLOK</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-5.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">BOOMBLOK</h2>
                             <p class="label-md">NT$3,200</p>
                         </a>
                     </div>
-                    <div class="product-list mr-24 mb-48">
+                    <div class="product-list ">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-6.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">R:UNER</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-6.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">R:UNER</h2>
                             <p class="label-md">NT$4,000</p>
                         </a>
                     </div>
-                    <div class="product-list mr-24 mb-48">
+                    <div class="product-list ">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-7.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">Sugar Snap</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-7.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">Sugar Snap</h2>
                             <p class="label-md">NT$4,000</p>
                         </a>
                     </div>
-                    <div class="product-list mb-48">
+                    <div class="product-list">
                         <a href="#">
-                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-8.png?raw=true" class="mb-12" alt="">
-                            <h2 class="headings-h6 mb-4">Neofoam</h2>
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-8.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">Neofoam</h2>
+                            <p class="label-md">NT$4,000</p>
+                        </a>
+                    </div>
+                    <div class="product-list d-none d-sm-block">
+                        <a href="#">
+                            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-9.png?raw=true" class="mb-12 mb-md-8" alt="">
+                            <h2 class="headings-h6 mb-4 mb-md-0">Buttermood</h2>
                             <p class="label-md">NT$4,000</p>
                         </a>
                     </div>
@@ -170,27 +184,28 @@
             </div>
         </div>        
     </main>
+    <!-- 加入會員 -->
     <div class="member d-flex jc-c ai-c ptb-24">
-        <p class="headings-h4 mr-24">加入會員取得 9 折優惠</p>
+        <p class="headings-h4 mr-24 h5-sm mr-sm-16">加入會員取得 9 折優惠</p>
         <button type="button" class="btn label-md btn-dark">
-            馬上註冊
+        馬上註冊
         </button>
     </div>
-    <div class="footer">
-        <div class="container border-bottom-24 pt-64">
-            <div class="d-flex jc-sb ai-c">
-                <img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/73cf206013997d2173d20441794095af8b1ee3b9/2025-week1/logo.svg" alt="">
-                <ul class="d-flex">
-                    <li><a href="#" class="mr-40 label-md ptb-12">商品列表</a></li>
-                    <li><a href="https://codepen.io/TristaWu/pen/MYJVQOa"  class="label-md ptb-12">品牌故事</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="container copyright paragraph-sm pb-64">
-            <p class="mb-4 mt-32">Copyright ©2025 URBNSTYLE</p>
-            <p>All Rights Reserved.</p>
-        </div>
-
+    <!-- footer -->
+    <div class="footer pt-64 pb-64 ptb-md-32">
+    <div class="container border-bottom-24">
+      <div class="d-flex jc-sb ai-c d-sm-block">
+        <a href="#" class="mb-sm-8"><img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/73cf206013997d2173d20441794095af8b1ee3b9/2025-week1/logo.svg" alt="logo"></a>
+        <ul class="d-flex d-sm-block plr-sm-12">
+          <li><a href="#" class="mr-40 label-md ptb-12 mb-sm-4 mr-sm-0">商品列表</a></li>
+          <li><a href="story.html"  class="label-md ptb-12">品牌故事</a></li>
+        </ul>
+      </div>
     </div>
-    
+    <div class="container copyright paragraph-sm">
+      <p class="mb-4 mt-32">Copyright ©2025 URBNSTYLE</p>
+      <p>All Rights Reserved.</p>
+    </div>
+  </div>   
 </body>
+</html>

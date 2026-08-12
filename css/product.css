@@ -8,7 +8,20 @@
 }
 
 .product-list {
-    width: 342px;
+    max-width: 342px;
+}
+
+.product-gap {
+    gap: 48px 24px;
+}
+
+@media (max-width: 767px) {
+    .product-list {
+        max-width: 169.5px;
+    }
+    .product-gap {
+    gap: 24px 12px;
+    }
 }
 
 .page-item .btn {

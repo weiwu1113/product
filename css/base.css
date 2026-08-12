@@ -1,0 +1,21 @@
+*,*::before,*::after {
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  font-family: "Noto Sans", sans-serif;
+  color: var(--color-neutral-900);
+}
+
+img {
+    display: block ;   /* 也可以設定 vertical-align: middle; */
+    max-width: 100%;   /* 照片不會被拉伸 */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;   /*inherit->繼承父元素文字的顏色， 也可以指定顏色 */
+  display: block ;
+}

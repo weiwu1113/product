@@ -7,7 +7,27 @@
 }
 
 .gap-24 {
-    gap: 24px ;
+    gap: 24px;
+}
+
+@media (max-width: 767px) {
+    .products-list {
+        width: 100%;
+    }
+    .products-main {
+        width: calc(100% + 24px);
+        margin-left: -12px;
+    }
+    /* margin-right: -12px; 原本的起點還是在：左邊 12px */
+    .products-main img {
+        width: 100%;
+    }
+    .gap-md-0 {
+        gap: 0px;
+    }
+    .gap-md-16 {
+        gap: 16px;
+    }
 }
 
 .discount {
@@ -61,10 +81,45 @@
 }
 
 .border-bottom {
-  border-bottom: 1px solid var(--color-neutral-300) ;
-  padding-bottom : 12px ;
+    border-bottom: 1px solid var(--color-neutral-300) ;
+    padding-bottom : 12px ;
 }
 
 .related-products {
-    width: 306px;
+    flex: 0 0 306px;
+}
+
+.heart {
+    display: none;
+    
+}
+
+@media (max-width: 767px) {
+    .booking-btn {
+        padding: 12px 83.5px;
+        width: 295px;
+        height: 48px;
+    }
+    .heart {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .heart .icon {
+        font-size: 24px;
+    }
+    .related-products {
+        flex: 0 0 300px;
+    }
+    .related-products-list {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+    
+    /* flex-grow: 0; 不放大 */
+    /*flex-shrink: 0; 不縮小 */
+    /*flex-basis: 300px; 固定寬度 */
+
 }

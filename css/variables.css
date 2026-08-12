@@ -1,0 +1,29 @@
+:root {
+  --column: 12; /* 拆分成 12 格網格系統 */
+  --gutter: 24px; /* gutter 配置 24px */
+
+  /*顏色*/
+  /*Primary*/
+  --color-primary-100: #F5FEE7;
+  --color-primary-200: #E8FEC5;
+  --color-primary-300: #C0FA73;
+  --color-primary-400: #57A203;
+  --color-primary-500: #477A11;
+
+  /* Neutral */
+  --color-neutral-0: #ffffff;
+  --color-neutral-100: #F8F9FA;
+  --color-neutral-200: #E9ECEF;
+  --color-neutral-300: #DEE2E6;
+  --color-neutral-400: #CED4DA;
+  --color-neutral-500: #ADB5BD;
+  --color-neutral-600: #6C757D;
+  --color-neutral-700: #495057;
+  --color-neutral-800: #343A40;
+  --color-neutral-900: #212529;
+
+  /* Functional */
+  --color-functional-danger-100: #FCF1F1 ;
+  --color-functional-danger-200: #EBA7A7 ;
+  --color-functional-danger-300: #D74F4F ;
+  }
