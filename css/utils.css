@@ -1,0 +1,430 @@
+.container {
+  max-width: 1320px;
+  margin : auto;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.d-flex {
+    display: flex ;
+}
+
+.fw-w {
+    flex-wrap: wrap;
+}
+
+.jc-c {
+    justify-content: center;
+}
+
+.jc-sb {
+    justify-content: space-between;
+}
+
+.ai-c {
+    align-items: center;
+}
+
+.d-none {
+        display: none;
+}
+
+@media (max-width: 767px) {
+    .d-md-block {
+        display: block;
+    }    
+    .d-md-none {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .d-sm-block {
+        display: block;
+    }
+    .d-sm-none {
+        display: none;
+    }
+}
+
+
+/* 格線系統設定 */
+/* 網格欄寬計算公式：(容器寬度 - 所有 gutter) / 總欄數 * 佔用欄數 + 欄內 gutter */
+/*
+2欄計算方式   width: calc((100% - 24px * 11) / 12 * 2 + 24px * 1);
+x=(100% - var(--gutter) * (var(--column) - 1)) / var(--column)->計算每一欄扣掉間距的實際欄位尺寸
+x* var(--span)->實際欄位尺寸*幾欄位=y
+y+間距(24px)*幾間距==>就是占據的比例了
+*/
+
+.col-2 {
+    --span: 2;
+    --gap-count: calc(var(--span) - 1);
+    width: calc(
+    (100% - var(--gutter) * (var(--column) - 1)) / var(--column) * var(--span) +
+      var(--gutter) * var(--gap-count)
+  );
+}
+
+.col-5 {
+    --span: 5;
+    --gap-count: calc(var(--span) - 1);
+    width: calc(
+    (100% - var(--gutter) * (var(--column) - 1)) / var(--column) * var(--span) +
+      var(--gutter) * var(--gap-count)
+  );
+}
+
+.col-7 {
+    --span: 7;
+    --gap-count: calc(var(--span) - 1);
+    width: calc(
+    (100% - var(--gutter) * (var(--column) - 1)) / var(--column) * var(--span) +
+      var(--gutter) * var(--gap-count)
+  );
+}
+
+.col-10 {
+    --span: 10;
+    --gap-count: calc(var(--span) - 1);
+    width: calc(
+    (100% - var(--gutter) * (var(--column) - 1)) / var(--column) * var(--span) +
+      var(--gutter) * var(--gap-count)
+  );
+}
+
+@media (max-width: 767px) {
+  :root {
+    --column: 4;
+    --gutter: 16px;
+  }
+
+  .col-md-1 { --span: 1; }
+  .col-md-2 { --span: 2; }
+  .col-md-3 { --span: 3; }
+  .col-md-4 { --span: 4; }
+}
+
+/*字型*/
+.headings-h1 {
+    font-size: 40px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.headings-h2 {
+    font-size: 32px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.headings-h3 {
+    font-size: 28px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.headings-h4 {
+    font-size: 24px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.headings-h5 {
+    font-size: 20px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.headings-h6 {
+    font-size: 16px ;
+    line-height: 1.2;
+    font-weight: 700 ;
+}
+
+.label-md {
+  font-weight: 500 ;
+  font-size: 16px ;
+}
+
+.paragraph-md {
+    font-size: 16px ;
+    font-weight: 400 ;  
+}
+
+.paragraph-sm {
+    font-size: 14px ;
+    font-weight: 400 ;  
+}
+
+@media (max-width: 767px) {
+    .h3-md {
+        font-size: 28px;
+    }
+    .h4-md {
+        font-size: 24px;
+    }
+    .h5-md {
+        font-size: 20px;
+    }
+    .h6-md {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .h3-sm {
+        font-size: 28px;
+    }
+    .h4-sm {
+        font-size: 24px;
+    }
+    .h5-sm {
+        font-size: 20px;
+    }
+    .h6-sm {
+        font-size: 16px;
+    }
+}
+
+
+.m-tb-16 {
+    margin-top: 16px ;
+    margin-bottom: 16px ;
+}
+
+.m-tb-24 {
+    margin-top: 24px ;
+    margin-bottom: 24px ;
+}
+
+.m-tb-32 {
+    margin-top: 32px ;
+    margin-bottom: 32px ;
+}
+
+.m-tb-64 {
+    margin-top: 64px ;
+    margin-bottom: 64px ;
+}
+
+.mr-2 {
+    margin-right: 2px ;
+}
+
+.mr-8 {
+    margin-right: 8px ;
+}
+
+.mr-12 {
+    margin-right: 12px ;
+}
+
+.mr-24 {
+    margin-right: 24px ;
+}
+
+.mr-48 {
+    margin-right: 48px ;
+}
+
+.mr-40 {
+    margin-right: 40px ;
+}
+
+.ml-24 {
+    margin-left: 24px;
+}
+
+.mt-8 {
+    margin-top: 8px ;
+}
+
+.mt-12 {
+    margin-top: 12px ;
+}
+
+.mt-32 {
+    margin-top: 32px ;
+}
+
+.mt-40 {
+    margin-top: 40px ;
+}
+
+.mt-44 {
+    margin-top: 44px ;
+}
+
+.mt-64 {
+  margin-top: 64px ;
+}
+
+.mb-4 {
+    margin-bottom: 4px;
+}
+
+.mb-8 {
+    margin-bottom: 8px;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.mb-16 {
+    margin-bottom: 16px;
+}
+
+.mb-24 {
+    margin-bottom: 24px;
+}
+
+.mb-32 {
+    margin-bottom: 32px;
+}
+
+.mb-48 {
+    margin-bottom: 48px;
+}
+
+@media (max-width: 767px) {
+    .mb-md-0 {
+        margin-bottom: 0;
+    }
+    .mb-md-8 {
+        margin-bottom: 8px;
+    }
+    .mb-md-12 {
+        margin-bottom: 12px;
+    }
+    .mb-md-16 {
+        margin-bottom: 16px;
+    }
+    .mb-md-24 {
+        margin-bottom: 24px;
+    }
+    .mb-md-32 {
+        margin-bottom: 32px;
+    }
+    .mtb-md-12 {
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }    
+    .mtb-md-16 {
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+    .mtb-md-32 {
+        margin-bottom: 32px;
+        margin-top: 32px;
+    }
+    .ml-md-0 {
+        margin-left: 0px;
+    }
+    .mr-md-8 {
+        margin-right: 8px;
+    }
+    .mr-md-12 {
+        margin-right: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .mr-sm-0 {
+        margin-right: 0;
+    }
+    .mr-sm-16 {
+        margin-right: 16px;
+    }
+    .mb-sm-4 {
+        margin-bottom: 4px;
+    }
+    .mb-sm-8 {
+        margin-bottom: 8px;
+    }
+    .m-tb-sm-12 {
+        margin-top: 12px ;
+        margin-bottom: 12px ;
+    }
+}
+
+.p-32 {
+    padding: 32px;
+}
+
+.ptb-7 {
+    padding-top: 7px ;
+    padding-bottom: 7px ;
+}
+
+.ptb-9-5 {
+    padding-top: 9.5px ;
+    padding-bottom: 9.5px ;
+}
+
+.ptb-12 {
+    padding-top: 12px ;
+    padding-bottom: 12px ;
+}
+
+.ptb-24 {
+    padding-top: 24px ;
+    padding-bottom: 24px ;
+}
+
+.ptb-48 {
+    padding-top: 48px ;
+    padding-bottom: 48px ;
+}
+
+.pt-64 {
+    padding-top: 64px;
+}
+
+.pb-64 {
+    padding-bottom: 64px;
+}
+
+@media (max-width: 767px) {
+    .p-md-24 {
+        padding: 24px;
+    }
+    .ptb-md-9-5 {
+        padding-top: 9.5px;
+        padding-bottom: 9.5px;
+    }
+    .ptb-md-16 {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+    .ptb-md-32 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+    .ptb-md-40 {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .pt-md-0 {
+        padding-top: 0px;
+    }
+    .pb-md-32 {
+        padding-bottom: 32px;
+    }
+}
+
+@media (max-width: 576px) {
+    .plr-sm-12 {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .ptb-sm-12 {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+    .ptb-sm-32 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+}
