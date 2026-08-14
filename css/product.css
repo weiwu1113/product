@@ -34,3 +34,10 @@
     background: var(--color-primary-300);
     font-weight: 500;
 }
+
+
+/*icon*/
+.icon-chevron {
+    font-size: 20px ;
+    padding: 0 ;
+}

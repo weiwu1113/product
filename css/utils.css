@@ -93,12 +93,26 @@ y+間距(24px)*幾間距==>就是占據的比例了
   );
 }
 
+/* 如果你沒有在 @media 裡面重新寫一次計算式
+瀏覽器抓不到更新後的環境變數，寬度計算會失效或直接跑版 */
+
+/* --- 手機版響應式修正 --- */
 @media (max-width: 767px) {
   :root {
     --column: 4;
     --gutter: 16px;
   }
 
+  /* 針對手機版覆寫原本的寬度計算，確保所有 col 在 4 欄架構下正確運作 */
+  .col-2, .col-5, .col-7, .col-10 {
+    --gap-count: calc(var(--span) - 1);
+    width: calc(
+      (100% - var(--gutter) * (var(--column) - 1)) / var(--column) * var(--span) +
+      var(--gutter) * var(--gap-count)
+    );
+  }
+
+  /* 獨立設定手機版專屬的欄位佔寬（如果你有在 HTML 寫 col-md-*） */
   .col-md-1 { --span: 1; }
   .col-md-2 { --span: 2; }
   .col-md-3 { --span: 3; }
