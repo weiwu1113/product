@@ -1,6 +1,18 @@
 .products-list {
-    width: 369px;
+    /* max-width: 369px; */
+    width: calc((100% - 8px) / 2);
 }
+
+.products-list img {
+    width: 100%;
+    height: auto;
+}
+
+.col-7 {
+    align-content: flex-start;
+    gap: 8px;
+}
+圖片上下距離不會被拉大
 
 .gap-8 {
     gap: 8px ;
@@ -12,7 +24,7 @@
 
 @media (max-width: 767px) {
     .products-list {
-        width: 100%;
+        max-width: 100%;
     }
     .products-main {
         width: calc(100% + 24px);
@@ -20,7 +32,7 @@
     }
     /* margin-right: -12px; 原本的起點還是在：左邊 12px */
     .products-main img {
-        width: 100%;
+        max-width: 100%;
     }
     .gap-md-0 {
         gap: 0px;
@@ -52,6 +64,10 @@
     text-align: center;
 }
 
+.colors-content:hover {
+    border: 1px solid var(--color-neutral-900);
+}
+
 .size .active {
     border: 1px solid var(--color-neutral-900);
 }
@@ -66,8 +82,15 @@
 }
 
 .favorite-btn {
-    padding: 12px 82px;
-    width: 50% ;
+    padding: 12px 0;
+    /* max-width: 50% ; */
+    flex: 1;
+    /* 兩個按鈕平分父元素的可用寬度 */
+    height: 48px;
+}
+
+.favorite-btn:hover {
+    border: 1px solid var(--color-neutral-900);
 }
 
 .material-symbols-outlined.icon {
@@ -75,9 +98,15 @@
 }
 
 .booking-btn {
-    padding: 12px 65.5px;
-    width: 259px;
+    padding: 12px 0;
+    flex: 1;
+    /* max-width: 50% ; */
+    /* max-width: 259px; */
     height: 48px;
+}
+
+.booking-btn:hover {
+    border: 1px solid var(--color-primary-300);
 }
 
 .border-bottom {
@@ -86,18 +115,18 @@
 }
 
 .related-products {
-    flex: 0 0 306px;
+    /* flex: 0 0 306px; */
+    max-width: 306px;
 }
 
 .heart {
     display: none;
-    
 }
 
 @media (max-width: 767px) {
     .booking-btn {
         padding: 12px 83.5px;
-        width: 295px;
+        max-width: 295px;
         height: 48px;
     }
     .heart {
@@ -111,7 +140,8 @@
         font-size: 24px;
     }
     .related-products {
-        flex: 0 0 300px;
+        /* flex: 0 0 300px; */
+        max-width: 300px;
     }
     .related-products-list {
         overflow-x: auto;

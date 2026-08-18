@@ -336,6 +336,9 @@ y+間距(24px)*幾間距==>就是占據的比例了
     .ml-md-0 {
         margin-left: 0px;
     }
+    .mr-md-0 {
+        margin-right: 0px;
+    }
     .mr-md-8 {
         margin-right: 8px;
     }
